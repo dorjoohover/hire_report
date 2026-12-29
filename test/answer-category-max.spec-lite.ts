@@ -110,6 +110,7 @@ Object.assign(r, {
   currentQuestionAnswers: new Map(),
   currentFormulas: {},
   formulaCache: new Map(),
+  groupMaxCache: new Map(),
   formulaStack: new Set(),
   userAnswer: {
     query: async (sql: string) =>
